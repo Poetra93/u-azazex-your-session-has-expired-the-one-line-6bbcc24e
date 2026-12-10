@@ -1,4 +1,4 @@
-# Safe by Throwing It Away
+# The Cookies Remember
 
 [![make.fun](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)](https://make.fun/c/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/Poetra93/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/rank.svg)](https://make.fun/c/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
@@ -6,7 +6,7 @@
 
 A one-line expired-session notice for the
 [make.fun competition](https://make.fun/c/u-azazex-your-session-has-expired-the-one-line-6bbcc24e):
-security theatre, taken to its logical conclusion.
+the site forgets your work, but never forgets you.
 
 Run it with:
 

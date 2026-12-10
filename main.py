@@ -4,8 +4,8 @@ import sys
 from pathlib import Path
 
 LINE = (
-    "Session expired for your security. Please log in again; we kept "
-    "your account safe by throwing away everything you just did."
+    "Session expired — log in again. We forgot your 47 minutes of unsaved work, "
+    "but the tracking cookies remember everything."
 )
 
 
